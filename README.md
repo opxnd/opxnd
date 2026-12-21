@@ -33,6 +33,8 @@
 
 <img src="https://skillicons.dev/icons?i=css" width="55" alt="CSS" />
 <img src="https://skillicons.dev/icons?i=js" width="55" alt="JavaScript" />
+<img src="https://skillicons.dev/icons?i=py" width="55" alt="Python" />
+<img src="https://skillicons.dev/icons?i=bash" width="55" alt="Shell" />
 <img src="https://skillicons.dev/icons?i=ts" width="55" alt="TypeScript" />
 
 </div>
